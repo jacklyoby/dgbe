@@ -1,0 +1,151 @@
+{
+  "protocol_id": "DGBE-AD-FROZEN-v1.0",
+  "status": "frozen",
+  "frozen_on": "2026-08-22",
+  "model": {
+    "encoder": "ResidualEncoder",
+    "numeric_input": "train-median/IQR robust scaling",
+    "categorical_embedding_dim": "min(8,max(2,ceil(sqrt(cardinality))))",
+    "categorical_special_tokens": {"MISSING": "cardinality", "MASK": "cardinality+1"},
+    "hidden_dim": 48,
+    "latent_dim": 8,
+    "residual_blocks": 2,
+    "normalization": "LayerNorm",
+    "activation": "GELU",
+    "dropout": 0.05,
+    "latent_l2_normalization": false,
+    "reconstruction_heads": {
+      "numeric": "linear + Huber(delta=1)",
+      "categorical": "one linear head per attribute + cross entropy"
+    }
+  },
+  "loss": {
+    "energy": "-tau_E*logsumexp(-e_k/tau_E)",
+    "local_energy": "||z-c_k||^2/(2*(r_k^2+eps)) + lambda_v*p*log(r_k+eps) - lambda_m*log(pi_k+eps)",
+    "unlabeled": "sum(stopgrad(omega_i)*E_i)/(sum(omega_i)+eps)",
+    "labeled_anomaly": "mean(relu(margin-E_a))",
+    "total": "L_U + lambda_A*L_A",
+    "masked_reconstruction": "pretraining only; excluded from joint loss and anomaly score",
+    "lambda_v": 0.05,
+    "lambda_m": 0.2,
+    "lambda_reconstruction_joint": 0.0,
+    "eps": 1e-06
+  },
+  "ball_update": {
+    "initialization": "K-means++ on unlabeled training latent vectors only",
+    "assignment": "softmax(-local_energy/tau_A)",
+    "normal_weight": "stopgrad(sigmoid((threshold-energy)/weight_temperature))",
+    "statistics_scope": "all unlabeled training samples once per epoch",
+    "update": "weighted moments followed by EMA",
+    "ema_beta": 0.15,
+    "assignment_temperature": 0.2,
+    "weight_temperature": 0.5,
+    "contamination": 0.1,
+    "r_min": 0.08,
+    "pi_min": 0.01,
+    "mass_smoothing": 0.0,
+    "dead_ball": "immediate reinitialization at the currently highest-energy insufficiently covered sample",
+    "update_order": "encode U; estimate weights; update balls without gradient; freeze balls; update encoder by gradient"
+  },
+  "optimization": {
+    "pretraining": {
+      "epochs": 60,
+      "batch_size": 64,
+      "mask_rate": 0.25,
+      "optimizer": "Adam",
+      "learning_rate": 0.002,
+      "weight_decay": 0.0,
+      "gradient_clip": 5.0
+    },
+    "joint": {
+      "max_epochs": 100,
+      "batch_size": 64,
+      "optimizer": "Adam",
+      "learning_rate": 0.0005,
+      "weight_decay": 0.0,
+      "gradient_clip": 5.0,
+      "warmup_epochs": 2
+    }
+  },
+  "hyperparameter_search": {
+    "strategy": "frozen three-stage coordinate grid; no post-test additions",
+    "selection_statistic": "mean validation AUPRC over all 3x3 label/model seeds",
+    "stage_1_structure": {
+      "n_balls": [1, 2, 3, 5]
+    },
+    "stage_2_boundary": {
+      "margin": [4.0, 8.0, 12.0],
+      "lambda_anomaly": [0.5, 1.0, 2.0]
+    },
+    "stage_3_robustness": {
+      "radius_shrinkage": [0.0, 0.5, 0.75],
+      "threshold_mode": ["quantile", "trimmed_quantile", "mad"]
+    },
+    "fixed_during_search": {
+      "lambda_v": 0.05,
+      "lambda_m": 0.2,
+      "tau_E": 0.2,
+      "tau_A": 0.2,
+      "contamination": 0.1,
+      "threshold_trim_fraction": 0.01,
+      "weight_temperature": 0.5
+    },
+    "tie_break": ["validation_AUROC", "smaller_hyperparameter_tuple_lexicographically"],
+    "candidate_count": 22
+  },
+  "data": {
+    "split_seed": 42,
+    "split": [0.6, 0.2, 0.2],
+    "stratified": true,
+    "preserve_original_class_ratio": true,
+    "resampling_before_split": false,
+    "preprocessing_fit_on": "training split only",
+    "numeric_missing": "training median plus missing indicator",
+    "categorical_missing": "dedicated MISSING token",
+    "test_policy": "sealed until one final candidate has been selected"
+  },
+  "label_sampling": {
+    "budgets": [5, 10, 20, 30],
+    "label_seeds": [2, 4, 8],
+    "model_seeds": [2, 4, 8],
+    "sampling": "one deterministic permutation of training anomalies per label seed",
+    "nested": true,
+    "remove_labeled_anomalies_from_unlabeled": true,
+    "minimum_unlabeled_training_anomalies": 1,
+    "infeasible_budget_policy": "record NA; never silently reduce the requested budget"
+  },
+  "early_stopping": {
+    "monitor": "validation_AUPRC",
+    "secondary": "validation_AUROC",
+    "evaluation_interval_epochs": 1,
+    "minimum_epochs": 20,
+    "patience": 15,
+    "min_delta": 0.0001,
+    "restore_best": true,
+    "tie_break": "higher validation AUROC, then earlier epoch",
+    "test_labels_visible": false
+  },
+  "evaluation": {
+    "primary": "AUPRC_average_precision",
+    "secondary": "AUROC",
+    "score_direction": "higher energy means more anomalous",
+    "per_dataset_budget": "one selected checkpoint, one test evaluation, no test standard deviation",
+    "cross_dataset": ["mean_rank", "median", "win_tie_loss", "Wilcoxon_signed_rank", "Holm_correction"],
+    "selection": "stage mean validation AUPRC; then unique checkpoint validation AUPRC, AUROC, label seed, model seed",
+    "float_precision": 8
+  },
+  "result_format": {
+    "encoding": "UTF-8",
+    "manifest": "manifest.json",
+    "split_indices": "splits/{dataset}.npz",
+    "label_indices": "labels/{dataset}_budget-{budget}_seed-{label_seed}.json",
+    "candidate_validation": "tables/candidate_validation.csv",
+    "selected_test": "tables/selected_test.csv",
+    "training_history": "histories/{run_id}.jsonl",
+    "checkpoint": "checkpoints/{run_id}.pt",
+    "summary_json": "summary.json",
+    "summary_markdown": "summary.md",
+    "overwrite": false,
+    "required_manifest_fields": ["protocol_id", "protocol_sha256", "created_at", "python", "pytorch", "device", "git_commit", "command"]
+  }
+}

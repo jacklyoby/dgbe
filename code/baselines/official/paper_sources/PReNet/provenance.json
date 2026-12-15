@@ -1,0 +1,33 @@
+{
+  "repo": "mala-lab/PReNet",
+  "url": "https://github.com/mala-lab/PReNet",
+  "commit": "cd9ce3f1de02bbaa87499d46d2c39b4883b03f4a",
+  "retrieved_utc": "2026-11-03T11:50:45.8947958Z",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_sha": "da53f22be1cb29e4ff7b126c9a6e96a6b42a6d2f",
+      "sha256": "f104c7a3f54389905348dc8c351b1344cf663dc4084298f237f7f6f4e7a8220d"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "6e665fce8f795a87df12d5f0cfb6084f38616a52",
+      "sha256": "d29e7ef5e383ff9d53fe91cc7806924c0eeb306e1a07d2598b17f0e7dede5709"
+    },
+    {
+      "path": "data_interpolation.py",
+      "git_sha": "5ebaa94d87a5272535aae41ef46aeedfe424fc2c",
+      "sha256": "bc65ad10b703edc5e9ab404c1e813b0acaac8e07202462598d0a05ab7e15a5b3"
+    },
+    {
+      "path": "prenet.py",
+      "git_sha": "93553dbe43b1dbbb0b762520dcb59fd9569b41b6",
+      "sha256": "f539fbb5d8c87dda164805b00e120f1e67ff68baee4ae2499680590ae120d1e2"
+    },
+    {
+      "path": "utils_new.py",
+      "git_sha": "93781093818fd8fada47351474326cc139025ba5",
+      "sha256": "d7c4b17c80ef0901b62e5c222b80b6df55528960f6c1b55e301cf7749cb64091"
+    }
+  ]
+}

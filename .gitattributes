@@ -1,0 +1,2 @@
+# Preserve original bytes for reproducibility checks.
+code/** -text

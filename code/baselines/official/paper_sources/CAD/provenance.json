@@ -1,0 +1,18 @@
+{
+  "repo": "JerryGao818/CAD",
+  "url": "https://github.com/JerryGao818/CAD",
+  "commit": "24f936810ea85f151774c949cbdbce9098e551a6",
+  "retrieved_utc": "2026-11-03T11:52:23.8670228Z",
+  "files": [
+    {
+      "path": "CAD-main.py",
+      "git_sha": "2b37b2aab509c40a2cb0d17088d7545392888fb1",
+      "sha256": "f9a6037d9900fd2f8c16698fa98ae682730552f8410c00c1b3701f50eb3f90ca"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "a4bebb5ea8b902cde30e0d0a20e44fc1ac40f348",
+      "sha256": "85e4e4afad0e768129ab517dce57f4229563e71aef49fc236a69f11a6518c0b0"
+    }
+  ]
+}

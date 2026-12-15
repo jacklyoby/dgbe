@@ -1,0 +1,23 @@
+{
+  "repo": "Mxeron/MGBOD",
+  "url": "https://github.com/Mxeron/MGBOD",
+  "commit": "552dfce9bf7af1f4d4324b04c3b2c88b47205405",
+  "retrieved_utc": "2026-11-03T11:50:19.2047440Z",
+  "files": [
+    {
+      "path": "Code/GB_generation_with_idx.py",
+      "git_sha": "68ad252984957b9e9bee88213abd8816f687a24d",
+      "sha256": "0338b14912ebb4e3768a2b12a32f6dad6124807f1ee997341efd766b98904f6a"
+    },
+    {
+      "path": "Code/MGBOD.py",
+      "git_sha": "7ef3609b6521935032d2bfc47d50fabaa0005cfa",
+      "sha256": "93b67f6249e1339c2a41f517ad35c75e60cebc0c1d87acb3ee7416b2fc8a67f7"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "1d37a10d08a07337eeded3b39e20a34db9df6224",
+      "sha256": "f02ac13814bf25f9c2b56686308a308b5d7755ec79b67294059b9e50f1887296"
+    }
+  ]
+}

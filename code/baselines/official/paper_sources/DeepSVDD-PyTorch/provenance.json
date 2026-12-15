@@ -1,0 +1,48 @@
+{
+  "repo": "lukasruff/Deep-SVDD-PyTorch",
+  "url": "https://github.com/lukasruff/Deep-SVDD-PyTorch",
+  "commit": "1901612d595e23675fb75c4ebb563dd0ffebc21e",
+  "retrieved_utc": "2026-11-03T11:54:19.9781109Z",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_sha": "6abb2077eaa4da32f8ecee13ce2ddcc310fee669",
+      "sha256": "254542737467c16d3a1391e4e9c1c52077ae5bc8055fd432df3e2b5f3d968d98"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "0e33d498700b7261146a189b73bc8ce344ca050b",
+      "sha256": "d16ef4635b50ae80d69f1f0da6566996c3fced928d875a55086566564c2266b1"
+    },
+    {
+      "path": "requirements.txt",
+      "git_sha": "10c407238b540f4cb2d92a6bd43f852332771aeb",
+      "sha256": "0a9002b7c3c1efc6450493c7601e46fac23f1ec52a2098f346c39dfa2587bfd7"
+    },
+    {
+      "path": "src/base/base_dataset.py",
+      "git_sha": "5989d72335854d8ef2e4bcc68302bed462947cd2",
+      "sha256": "a2a5ee99e0a71bab10193545247f194b9f921d50f73e6037977590808c62ee96"
+    },
+    {
+      "path": "src/base/base_net.py",
+      "git_sha": "c3c9950d84e9a24a0559c448bc183b9d2793985d",
+      "sha256": "77a9efaf0058989f1ad0254854339595a6e18a1f89cabbbb3b59a28991b6b493"
+    },
+    {
+      "path": "src/base/base_trainer.py",
+      "git_sha": "530eee5b0d7d8001343dffdfdb65d4b21255e01a",
+      "sha256": "2290c8ed452e28614e70d02e6669cca776193e52343bafb10b6b9aaa213aa6b6"
+    },
+    {
+      "path": "src/optim/ae_trainer.py",
+      "git_sha": "b8192578d01a16e0470637b1e5eed1a2378f4ce7",
+      "sha256": "c001ebeebd7e143620919ecd2266326de447a321a1254709077f889f1f73c2fa"
+    },
+    {
+      "path": "src/optim/deepSVDD_trainer.py",
+      "git_sha": "d338b876c0e59657f6e2e4b14db962d75962128f",
+      "sha256": "1cd8834b5061acb8b2611f0395471ef00c2dbd7a9074d901c54e69dd0d6f259c"
+    }
+  ]
+}

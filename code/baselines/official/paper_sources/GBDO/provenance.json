@@ -1,0 +1,23 @@
+{
+  "repo": "Mxeron/GBDO",
+  "url": "https://github.com/Mxeron/GBDO",
+  "commit": "f75fb01cf60c3c20dd0e4539136a2808365691e9",
+  "retrieved_utc": "2026-11-03T11:50:24.5843159Z",
+  "files": [
+    {
+      "path": "Code/GBDO.py",
+      "git_sha": "cc92a053fb4664f23084f6bd4812f1337f89467c",
+      "sha256": "da0ee26ba432252e3866291709093b57c8053738aa9dec7b26eb9a14de05054e"
+    },
+    {
+      "path": "Code/GB_generation.py",
+      "git_sha": "f1e94b5868de9b0395880aa5fe1f88c55784c2ed",
+      "sha256": "2548a81666ee2b9b4c7e04a36f436fa9ce0d04a154fd2237d99984ec3bf1b886"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "8f70ee5a251875cd2480c17418251768c6b6766c",
+      "sha256": "94d2f8998e613829d3d0346d5edf295a8d373a3eac52a892cf45d9488b429122"
+    }
+  ]
+}

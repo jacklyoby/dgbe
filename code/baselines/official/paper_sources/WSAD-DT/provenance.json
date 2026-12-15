@@ -1,0 +1,58 @@
+{
+  "repo": "Walid10010/Weakly-Supervised-Anomaly-Detection-via-Dual-Tailed-Kernel",
+  "url": "https://github.com/Walid10010/Weakly-Supervised-Anomaly-Detection-via-Dual-Tailed-Kernel",
+  "commit": "b59c4aa4595fd24462e9c6852c1fc792a0dc7d0d",
+  "retrieved_utc": "2026-11-03T11:52:35.6651679Z",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "git_sha": "2883dadc294cb9a1393d86ab62f02523a153d530",
+      "sha256": "9b5d86d5425f6c0c7e04fe3bff9933dfedbc02c41b64e379e959e91d88d8e8ca"
+    },
+    {
+      "path": "CITATION.cff",
+      "git_sha": "fc98d38c6378f11a4840388ab0ab4fb0d9a92fef",
+      "sha256": "7ee4825ed87320cbe941ccf13ad416794ca4cfa76b21ea0bd06b70198e41852b"
+    },
+    {
+      "path": "IMPLEMENTATION_NOTES.md",
+      "git_sha": "48db6537b1caaa158b5933ce3103f6317d1586a2",
+      "sha256": "e554f5aae7e385599bd51aa662aaf2eacbdcee045485af57fc79817a3e0f2bbe"
+    },
+    {
+      "path": "LICENSE",
+      "git_sha": "b4a9e72c66c4e99881c809f4740bfa16d5de8b8c",
+      "sha256": "5db0dec7836f92cd2be64749f4d2c92997ec2082cd686bf6c3c3072ee7492688"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "ead395ad7235b89a4631824e47dc996dce13c035",
+      "sha256": "a530ff178cf53371833c8220ee342008333f55d8887853349795648e63f3f842"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_sha": "cedff832a22f40ba824eb9796bb36385af6a25ac",
+      "sha256": "8009e09a33beec6cf540332a59582d9cb1c1e704407ece634e9517a35bbc5ffb"
+    },
+    {
+      "path": "requirements.txt",
+      "git_sha": "f6369359b53927a156dd59ae7141200ff07ac752",
+      "sha256": "12ffabb7ab3e21f6b52279af771617ee042d7e46a7c1f83f554c00647a4d4cf2"
+    },
+    {
+      "path": "wsad_dt/__init__.py",
+      "git_sha": "8ce30031332841201ca16282d3f675ffa7bd64bf",
+      "sha256": "1e0b113f6e4a7c84460721468523a3121e971d14504a8635a1b3a4d5023fe6e6"
+    },
+    {
+      "path": "wsad_dt/_model.py",
+      "git_sha": "7780c62510650ddaa44e5a1f9102db4aa232b492",
+      "sha256": "75d1b0400dd56afd8293b13f42a21577d32d7a79988199b68838fa4eb214b105"
+    },
+    {
+      "path": "wsad_dt/_reference.py",
+      "git_sha": "f095fe10fa9c31f4be7422afb0eeceba7fc18338",
+      "sha256": "9033a7ed0b4d59db188b6748c80239a46c9f076e2c108553406b5c4fe20233f0"
+    }
+  ]
+}

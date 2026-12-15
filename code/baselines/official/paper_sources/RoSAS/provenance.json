@@ -1,0 +1,38 @@
+{
+  "repo": "xuhongzuo/rosas",
+  "url": "https://github.com/xuhongzuo/rosas",
+  "commit": "5fefc376f90f24f6a90e9ede4113a84eeca4b2f9",
+  "retrieved_utc": "2026-11-03T11:52:19.1174070Z",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_sha": "0db99e39a99ef8e70d4876f09116b46e0f23d69e",
+      "sha256": "a7e35225965b0e64df02a728e96b159a89f45939543839501c267f97b3b01f6f"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "2fc152103fea27842243c68c59b27776a20802a5",
+      "sha256": "a0192ccb409effd36070677e0019591b0123ecca110fbc708541b921386a0d7d"
+    },
+    {
+      "path": "RoSAS.py",
+      "git_sha": "b71fccaddbac25d8ba7d57b7818d57b09c8067ce",
+      "sha256": "41aeb2db12dd93988032d854a81610982adb54146e07ed0d81a8c605e0d300b5"
+    },
+    {
+      "path": "configs.py",
+      "git_sha": "d26e94e71e9f9cfcacf062dc6cf45da284feda67",
+      "sha256": "fbea86d851016c079f5b644c290d071ed17ab1cb41340cb4903764e15d035bfd"
+    },
+    {
+      "path": "configs.yaml",
+      "git_sha": "818f6919820ddf530e18155cf008f0d9883964e8",
+      "sha256": "5d81307e933e4a35fad0a5a42051958a97a51ce151a47223f46038a2453b417b"
+    },
+    {
+      "path": "utils.py",
+      "git_sha": "570dccf1fd7c81068ca40dc1ae51ef128836c5e1",
+      "sha256": "c8283093473f694d573876eca93a223f6c874db2b1ee6726048b1189a7ce9595"
+    }
+  ]
+}

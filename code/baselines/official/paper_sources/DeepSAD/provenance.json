@@ -1,0 +1,53 @@
+{
+  "repo": "lukasruff/Deep-SAD-PyTorch",
+  "url": "https://github.com/lukasruff/Deep-SAD-PyTorch",
+  "commit": "2e7aca37412e7f09d42d48d9e722ddfb422c814a",
+  "retrieved_utc": "2026-11-03T11:52:12.1997632Z",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_sha": "15bd14254085b53c3ccb2d2298cddb6764020884",
+      "sha256": "6e408ad8eea6de28b0bb233d620e5be9eab3c423882cc6cb2c9a680170e0d6d8"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "705bd133b55cf681b6a9f3e6a2e3d0f54745855c",
+      "sha256": "661aec05155d8266b8d0ae7eed773c29d70ab62f5d4baf0db7ee373cfadb34c2"
+    },
+    {
+      "path": "requirements.txt",
+      "git_sha": "7df715fc9b74546affbcee0e85c1bb96eecdf7ef",
+      "sha256": "9b0b96137feff98249e4568738ed9e3cebb5cf6bc806f2f492a3c7fbd6d290bc"
+    },
+    {
+      "path": "src/base/base_dataset.py",
+      "git_sha": "5989d72335854d8ef2e4bcc68302bed462947cd2",
+      "sha256": "a2a5ee99e0a71bab10193545247f194b9f921d50f73e6037977590808c62ee96"
+    },
+    {
+      "path": "src/base/base_net.py",
+      "git_sha": "af90a9a0a6280307b48b360cd3bf2ec3d8856782",
+      "sha256": "e721b182994f14130d21a23cdf295532d0b24617a0f428d438b176045c7109cf"
+    },
+    {
+      "path": "src/base/base_trainer.py",
+      "git_sha": "530eee5b0d7d8001343dffdfdb65d4b21255e01a",
+      "sha256": "2290c8ed452e28614e70d02e6669cca776193e52343bafb10b6b9aaa213aa6b6"
+    },
+    {
+      "path": "src/networks/mlp.py",
+      "git_sha": "77549312cbcf82b49bbfb31f0b75e636672e76f4",
+      "sha256": "e00e1af7d5cab571c782643119706265ff157fe341c2a1541b8bcc765f6e3320"
+    },
+    {
+      "path": "src/optim/DeepSAD_trainer.py",
+      "git_sha": "44b1118def4b88c0dace00a9c5ad491de6195da8",
+      "sha256": "69ac0bd8ecc6ca34ffd2ea9031ea383b065bc10389b30b8fcaddcc48fa6a52ed"
+    },
+    {
+      "path": "src/optim/ae_trainer.py",
+      "git_sha": "c148b1653c92535a79364520065297e2b3a16a22",
+      "sha256": "edb399babeeeaf7c7409d884ff902587a683392aa1663fd5c93963cffd5f488c"
+    }
+  ]
+}

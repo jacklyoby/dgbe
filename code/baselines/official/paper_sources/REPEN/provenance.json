@@ -1,0 +1,23 @@
+{
+  "repo": "GuansongPang/deep-outlier-detection",
+  "url": "https://github.com/GuansongPang/deep-outlier-detection",
+  "commit": "be730653d3731e989ef142177a808c711690e272",
+  "retrieved_utc": "2026-11-03T11:50:29.1599360Z",
+  "files": [
+    {
+      "path": "README.md",
+      "git_sha": "3bf54a2f4a8b3cf88ae96708b8815d49608e9350",
+      "sha256": "e603e3eedf0deca86d031736e84bcc47b123d3b91813bf2223041095299b913b"
+    },
+    {
+      "path": "rankod.py",
+      "git_sha": "64046a462e75671c83d92e4712f36da5a2f92f35",
+      "sha256": "6eed2bab46ea9038551f2339cc39739aed267bf1ec989084bcffc9ee7cd264ad"
+    },
+    {
+      "path": "utilities.py",
+      "git_sha": "b504fbd65348077a84732d7b852a69dfbbe2f429",
+      "sha256": "fa9ea768a6cd06915dae4c68daa33f6ec0441ad48a664eb7081564819bab03d2"
+    }
+  ]
+}

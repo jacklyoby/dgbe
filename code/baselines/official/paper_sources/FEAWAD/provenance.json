@@ -1,0 +1,28 @@
+{
+  "repo": "yj-zhou/Feature_Encoding_with_AutoEncoders_for_Weakly-supervised_Anomaly_Detection",
+  "url": "https://github.com/yj-zhou/Feature_Encoding_with_AutoEncoders_for_Weakly-supervised_Anomaly_Detection",
+  "commit": "6c3fbb61d24fd46dc635dc306532cf5836a1138b",
+  "retrieved_utc": "2026-11-03T11:50:39.0340180Z",
+  "files": [
+    {
+      "path": "FEAWAD.py",
+      "git_sha": "70c83bdcb663ec74cfcd32e41fafba1126909331",
+      "sha256": "53f93ba6e796594688871f0b62309420f99eb5c78bc1564b44c712507bf6b46c"
+    },
+    {
+      "path": "LICENSE",
+      "git_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "dbfba8611e28cb64688d1ff4d78adf3b90017cfa",
+      "sha256": "edc5884b7b37c11a8713c9308a9eed13a8b453349966abc489132ee886949f38"
+    },
+    {
+      "path": "toolsdev.py",
+      "git_sha": "120131523ce5be30610d82611d25d0fa185d8557",
+      "sha256": "c674ec05fe6cbe1d4703191741fd07987b3eba76567d7271f59f84c46b36a6e7"
+    }
+  ]
+}
